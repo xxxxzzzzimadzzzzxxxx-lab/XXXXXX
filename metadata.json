@@ -1,0 +1,6 @@
+{
+  "name": "NovelCraft AI",
+  "description": "Complete novel reading, writing, creating and editing studio with AI assistant, dual language support (English & Arabic), Obsidian markdown vault sync, NotebookLM context builder, ChatGPT outliner, Gemini idea generator, Cloud consistency checker, and DeepSeek writer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
